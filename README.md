@@ -1,6 +1,7 @@
 # 📺 Netflix Clone
-
-A **Netflix Clone** built using HTML, CSS, and JavaScript, following a tutorial by **GreatStack** on YouTube. This project replicates the UI of Netflix, including the homepage layout, banner, movie categories, and hover effects.
+ 
+ I recently completed a **full-stack Netflix Clone** where I recreated the core Netflix experience using React JS (Vite), Firebase, and the TMDB API.
+ This project allowed me to combine frontend design with backend integration, resulting in a fully functional and responsive web application.
 
 ## 🚀 Live Demo
 
@@ -35,18 +36,20 @@ A **Netflix Clone** built using HTML, CSS, and JavaScript, following a tutorial 
    ```
 3. **Open `index.html` in Your Browser**
 
-## 📚 Tech Stack
+## ⚡ Technologies Used
 
-- **HTML** – Structure of the page
-- **CSS** – Styling and responsiveness
-- **JavaScript** – Dynamic interactions
-- **Firebase** – Authentication & User Management
-- **TMDB API** – Fetching Movie Data
+- **React JS** (with Vite) → for building the frontend, components, and routing.
+- **Firebase** → for authentication (login, signup, logout) and Firestore database.
+- **TMDB API** → to fetch live movie data (popular, trending, top rated, upcoming).
+- **React Router** → to handle navigation between Home, Login, and Player pages.
+- **CSS3** → for styling, responsiveness, hover effects, and UI enhancements.
+- **YouTube Embed** → for playing trailers inside the Video Player page.
+- **React Toastify** (optional) → for notifications like errors and feedback.
 
 ## 🎥 Reference
 
 This project is inspired by the tutorial from **GreatStack** on YouTube. Watch the full tutorial here:\
-🎥 [GreatStack's Netflix Clone Tutorial](https://www.youtube.com/c/GreatStack)
+🎥 [GreatStack's Netflix Clone Tutorial](https://www.youtube.com/watch?v=YQQD67N5pi0)
 
 ## 🙌 Contributing
 
